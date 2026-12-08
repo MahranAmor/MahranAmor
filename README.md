@@ -15,58 +15,24 @@
 
 ---
 
-## 🔁 How I ship ML systems
+## 🏆 Flagship MLOps project
 
-```mermaid
-flowchart LR
-    A["📦 Data<br/>DVC · validation"] --> B["🧪 Train<br/>MLflow tracking"]
-    B --> C["📏 Evaluate<br/>sealed tests · baselines"]
-    C --> D["🏷️ Register<br/>champion / challenger"]
-    D --> E["🚀 Serve<br/>FastAPI · Docker · K8s"]
-    E --> F["📈 Monitor<br/>Prometheus · Evidently"]
-    F -- "drift > threshold" --> B
-```
+<table>
+<tr>
+<td valign="top">
 
-| Stage | What I do | Where you can see it |
-|---|---|---|
-| **Data** | Version datasets and artefacts with DVC; block the pipeline on invalid batches | [Fraud detection MLOps](https://github.com/MahranAmor/MLOPS-Fraud-Detection) |
-| **Training** | Track every run in MLflow (params, metrics, Git and DVC tags); compare several model families | [Fraud detection MLOps](https://github.com/MahranAmor/MLOPS-Fraud-Detection), [TalentMatch AI](https://github.com/MahranAmor/Ai-Talent-Match) |
-| **Evaluation** | Sealed test sets opened once, baselines, confidence intervals, cross-dataset tests; I report missed targets | [TalentMatch AI](https://github.com/MahranAmor/Ai-Talent-Match), [Fall detection](https://github.com/MahranAmor/UR-Fall-Detection) |
-| **Release** | MLflow registry with a `champion` alias; a challenger is promoted only if it wins **and** passes a scenario test | [Fraud detection MLOps](https://github.com/MahranAmor/MLOPS-Fraud-Detection) |
-| **Serving** | FastAPI services, Docker images with immutable tags, Kubernetes deployments with automatic rollback | [Fraud detection MLOps](https://github.com/MahranAmor/MLOPS-Fraud-Detection), [TalentMatch AI](https://github.com/MahranAmor/Ai-Talent-Match) |
-| **Operations** | Prometheus metrics and alerts, Evidently drift reports, drift-triggered retraining from Jenkins | [Fraud detection MLOps](https://github.com/MahranAmor/MLOPS-Fraud-Detection) |
+#### [Fraud detection: end-to-end MLOps platform](https://github.com/MahranAmor/MLOPS-Fraud-Detection)
+Card-fraud detection run as a full loop: **DVC** data versioning → **MLflow** tracking and registry →
+**drift-triggered retraining** in Jenkins (Evidently) → champion / challenger promotion with a scenario
+test → **Docker + Kubernetes** deployment with automatic rollback → **Prometheus** monitoring and Slack alerts.
 
----
+`DVC` `MLflow` `Jenkins` `Docker` `Kubernetes` `Prometheus` `Evidently` `FastAPI` `Next.js` `LightGBM`
 
-## 🏆 Flagship: [Fraud detection, end-to-end MLOps platform](https://github.com/MahranAmor/MLOPS-Fraud-Detection)
+➡️ <a href="https://github.com/MahranAmor/MLOPS-Fraud-Detection#-at-a-glance-english">Architecture, pipelines and quality gates</a>
 
-A card-fraud detector run as a full MLOps loop: data and models are versioned, a drift report decides
-when to retrain, a new model reaches production only after beating the current one, and production is
-monitored.
-
-```mermaid
-flowchart TB
-    subgraph CT ["① Continuous training: Jenkins"]
-        direction LR
-        V[Data validation] --> DR{"Drift > 30 %?<br/>(Evidently)"}
-        DR -- yes --> T["Train 4 models<br/>RF · XGBoost · LightGBM · CatBoost"]
-        T --> CC{"Challenger beats<br/>champion (PR-AUC)?"}
-        CC -- yes --> ST["Scenario test<br/>≥ 9 / 11 real frauds"]
-    end
-    subgraph CD ["② Delivery and operations"]
-        direction LR
-        R[("MLflow registry<br/>alias champion")] --> D["Deploy pipeline<br/>Docker tag build-commit<br/>kubectl + auto rollback"]
-        D --> K["Kubernetes<br/>FastAPI /predict · Next.js"]
-        K -- /metrics --> P[Prometheus] --> AM["Alertmanager → Slack"]
-    end
-    CT -- "promoted champion" --> CD
-```
-
-- **Two Jenkins pipelines:** continuous training (validation → drift → training → promotion) and deployment (pull the champion from the registry, build, roll out, roll back on failure).
-- **Quality gates:** blocking data validation, PR-AUC champion / challenger rule, a recall gate on 11 real frauds, and 23 unit tests.
-- **Observability:** prediction latency histogram, drift metrics pushed to the API, CI results through the Pushgateway, Slack alerts.
-
-`DVC` `DagsHub` `MLflow` `Jenkins` `Docker` `Kubernetes` `Helm` `Prometheus` `Alertmanager` `Evidently` `FastAPI` `Next.js` `LightGBM`
+</td>
+</tr>
+</table>
 
 ---
 
