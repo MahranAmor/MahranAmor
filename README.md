@@ -1,8 +1,8 @@
-<h1 align="center">Hi, I'm Mahrane Amor 👋</h1>
 <p align="center">
-  <b>Final-year AI engineering student</b> · Monastir, Tunisia<br>
-  NLP · computer vision · graph ML · MLOps: models that are measured honestly and shipped as working apps
+  <img src="assets/header.svg" width="100%" alt="Mahrane Amor: AI Engineering student, Monastir, Tunisia">
 </p>
+
+<p align="center"><i>NLP · computer vision · graph ML · MLOps: models that are measured honestly and shipped as working apps</i></p>
 
 <p align="center">
   <a href="https://mahranamor.github.io"><img src="https://img.shields.io/badge/Portfolio-mahranamor.github.io-2563eb?style=for-the-badge" alt="Portfolio"></a>
