@@ -59,7 +59,7 @@ flowchart TB
         D --> K["Kubernetes<br/>FastAPI /predict · Next.js"]
         K -- /metrics --> P[Prometheus] --> AM["Alertmanager → Slack"]
     end
-    ST --> R
+    CT -- "promoted champion" --> CD
 ```
 
 - **Two Jenkins pipelines:** continuous training (validation → drift → training → promotion) and deployment (pull the champion from the registry, build, roll out, roll back on failure).
