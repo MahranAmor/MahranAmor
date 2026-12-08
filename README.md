@@ -87,7 +87,7 @@ End-to-end platform for detecting fraudulent card transactions.
 |---|---|
 | [GlioScan: 3D brain tumor segmentation](https://github.com/MahranAmor/-3D-brain-tumor-segmentation) | 2D and 3D U-Net on BraTS 2021 MRI with a FastAPI web UI; mean Dice **0.942** |
 | [Road accident severity prediction](https://github.com/MahranAmor/road-accident-severity-prediction) | ML on French road accident data (2022), served by a FastAPI backend |
-| [Anomaly detection in 5G networks](https://github.com/MahranAmor/Intelligent-Monitoring-and-Anomaly-Detection-in-5G-Networks) | Intelligent monitoring and anomaly detection for 5G network data |
+| [Anomaly detection in 5G networks](https://github.com/MahranAmor/Intelligent-Monitoring-and-Anomaly-Detection-in-5G-Networks) | Anomaly detection on 5G network metrics, with a real-time pipeline (Kafka streaming, FastAPI) |
 | [Tayara.tn vehicle scraper](https://github.com/MahranAmor/Tayara.tn-Vehicle--Scraper) | n8n workflow and Python script that turn vehicle ads into a clean CSV, with a Mistral agent |
 
 ---
