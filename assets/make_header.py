@@ -6,15 +6,15 @@ Pure SVG + SMIL (no external service, no web font), so it renders in GitHub's im
 from pathlib import Path
 
 NAME = "Mahrane Amor"
-PLACE = "AI Engineering student · Monastir, Tunisia"
+PLACE = "AI Engineer · MLOps  —  final-year student, Monastir, Tunisia"
 ROLES = [
-    "Building multi-agent NLP systems",
-    "Computer vision that works in new rooms",
-    "Graph ML on 203k Bitcoin transactions",
-    "From notebook to Kubernetes (MLOps)",
+    "Shipping ML models to Kubernetes",
+    "Drift-triggered retraining: DVC + MLflow",
+    "Multi-agent LLM systems, 100% local",
+    "Evaluation first: sealed tests, real baselines",
 ]
 W, H = 1000, 240
-FS = 24                 # role font size (monospace)
+FS = 22                 # role font size (monospace)
 CW = FS * 0.6           # monospace character width
 SLOT = 4.0              # seconds per role
 TYPE, ERASE = 1.4, 0.5  # typing and erasing time inside a slot
