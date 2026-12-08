@@ -41,6 +41,9 @@ Local multi-agent recruitment assistant for the Tunisian and French job markets.
 
 #### [Fall detection from video](https://github.com/MahranAmor/UR-Fall-Detection)
 Fall / no-fall from a video, with a demo for a video file, a folder or a live camera.
+
+<img src="https://raw.githubusercontent.com/MahranAmor/UR-Fall-Detection/main/docs/demo_fall.gif" width="100%" alt="Fall detection demo">
+
 - Hand-made descriptors (HOG, LBP, SIFT + KNN / SVM / RF) compared with CNNs and skeleton models
   (rules, LSTM, graph network).
 - Tested on **3 more datasets** (new cameras, rooms and people).
