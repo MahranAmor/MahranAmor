@@ -45,17 +45,21 @@ when to retrain, a new model reaches production only after beating the current o
 monitored.
 
 ```mermaid
-flowchart LR
-    subgraph CT ["Continuous training (Jenkins)"]
-        V[Data validation] --> DR{Drift > 30 %?<br/>Evidently}
-        DR -- yes --> T[Train RF · XGBoost<br/>LightGBM · CatBoost]
-        T --> CC{Challenger beats<br/>champion on PR-AUC?}
-        CC -- yes --> ST[Scenario test<br/>≥ 9 / 11 real frauds]
+flowchart TB
+    subgraph CT ["① Continuous training: Jenkins"]
+        direction LR
+        V[Data validation] --> DR{"Drift > 30 %?<br/>(Evidently)"}
+        DR -- yes --> T["Train 4 models<br/>RF · XGBoost · LightGBM · CatBoost"]
+        T --> CC{"Challenger beats<br/>champion (PR-AUC)?"}
+        CC -- yes --> ST["Scenario test<br/>≥ 9 / 11 real frauds"]
     end
-    ST --> R[(MLflow registry<br/>alias champion)]
-    R --> CD["Deploy pipeline<br/>Docker build-commit tag<br/>kubectl + auto rollback"]
-    CD --> K8s["Kubernetes<br/>FastAPI /predict · Next.js"]
-    K8s -- /metrics --> P[Prometheus] --> AM[Alertmanager → Slack]
+    subgraph CD ["② Delivery and operations"]
+        direction LR
+        R[("MLflow registry<br/>alias champion")] --> D["Deploy pipeline<br/>Docker tag build-commit<br/>kubectl + auto rollback"]
+        D --> K["Kubernetes<br/>FastAPI /predict · Next.js"]
+        K -- /metrics --> P[Prometheus] --> AM["Alertmanager → Slack"]
+    end
+    ST --> R
 ```
 
 - **Two Jenkins pipelines:** continuous training (validation → drift → training → promotion) and deployment (pull the champion from the registry, build, roll out, roll back on failure).
