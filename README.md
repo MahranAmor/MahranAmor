@@ -73,7 +73,7 @@ Multi-agent recruitment assistant running **100 % locally** (one 6 GB GPU, no cl
 <tr>
 <td width="50%" valign="top">
 
-#### [Bitcoin GML: illicit transactions](https://github.com/ademghorbel/bitcoin-gml)
+#### [Bitcoin GML: illicit transactions](https://github.com/MahranAmor/bitcoin-gml)
 Graph ML on the Elliptic dataset (203k transactions) with a **temporal split**, to avoid leaking the future.
 - Centralities, node2vec, GCN / GraphSAGE / GAT (5 seeds), hybrid GNN embeddings + RF.
 - Best illicit F1 **0.830**; overfitting check and drift tests.
