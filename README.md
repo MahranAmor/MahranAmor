@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://mahranamor.github.io"><img src="https://img.shields.io/badge/Portfolio-mahranamor.github.io-2563eb?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/mahran-amor-77a424224"><img src="https://img.shields.io/badge/LinkedIn-Mahrane%20Amor-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Focus-AI%20Engineering%20%C2%B7%20MLOps-7c3aed?style=for-the-badge" alt="Focus: AI Engineering and MLOps">
   <img src="https://img.shields.io/badge/Open%20to-PFE%20%2F%20internship%20%2F%20junior%20roles-16a34a?style=for-the-badge" alt="Open to opportunities">
 </p>
