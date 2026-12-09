@@ -39,6 +39,12 @@ CARDS = [
      "metric": "Best illicit F1 0.830",
      "stack": ["PyTorch Geometric", "NetworkX", "scikit-learn"],
      "accent": (244, 63, 94)},
+    {"repo": "GlioScan", "kicker": "MEDICAL IMAGING · DEEP LEARNING", "title": "GlioScan",
+     "subtitle": "3D brain tumor segmentation",
+     "pitch": ["2D and 3D U-Net on BraTS 2021 MRI (4 modalities),", "served through a FastAPI web UI."],
+     "metric": "Mean Dice 0.942 · trained on one 6 GB GPU",
+     "stack": ["PyTorch", "3D U-Net", "NiBabel", "FastAPI"],
+     "accent": (192, 132, 252)},
 ]
 
 
