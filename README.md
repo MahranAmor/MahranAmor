@@ -85,7 +85,7 @@ Graph ML on the Elliptic dataset (203k transactions) with a **temporal split**, 
 </td>
 <td width="50%" valign="top">
 
-#### [GlioScan: 3D brain tumor segmentation](https://github.com/MahranAmor/-3D-brain-tumor-segmentation)
+#### [GlioScan: 3D brain tumor segmentation](https://github.com/MahranAmor/GlioScan)
 2D and 3D U-Net on BraTS 2021 MRI, served through a FastAPI web UI.
 - Mean Dice **0.942** (WT 0.926 · TC 0.953 · ET 0.946).
 - Trained on a single 6 GB laptop GPU (about 80 min for the 3D model).
