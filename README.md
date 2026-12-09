@@ -152,7 +152,7 @@ Graph ML on the Elliptic dataset (203k transactions) with a **temporal split**, 
 | Project | What it does |
 |---|---|
 | [Anomaly detection in 5G networks](https://github.com/MahranAmor/Intelligent-Monitoring-and-Anomaly-Detection-in-5G-Networks) | Anomaly detection on 5G network metrics, with a real-time pipeline (Kafka streaming, FastAPI) |
-| [Road accident severity prediction](https://github.com/MahranAmor/road-accident-severity-prediction) | ML on French road accident data (2022), served by a FastAPI backend |
-| [Tayara.tn vehicle scraper](https://github.com/MahranAmor/Tayara.tn-Vehicle--Scraper) | n8n workflow and Python script that turn vehicle ads into a clean CSV, with a Mistral agent |
+| [Road accident severity prediction](https://github.com/MahranAmor/road-accident-severity-prediction) | XGBoost on 55k French accidents (2022), tuned for recall: 82 % of severe accidents caught vs 45 % for the plain model; FastAPI backend |
+| [Tayara.tn vehicle scraper](https://github.com/MahranAmor/Tayara.tn-Vehicle--Scraper) | n8n workflow and Python script that turn vehicle ads into a clean table, with a Mistral agent |
 
 </details>
