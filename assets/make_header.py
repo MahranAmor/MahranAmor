@@ -10,7 +10,7 @@ PLACE = "AI Engineer · MLOps  —  final-year student, Monastir, Tunisia"
 ROLES = [
     "Shipping ML models to Kubernetes",
     "Drift-triggered retraining: DVC + MLflow",
-    "Multi-agent LLM systems, 100% local",
+    "Multi-agent LLM systems",
     "Evaluation first: sealed tests, real baselines",
 ]
 W, H = 1000, 240
